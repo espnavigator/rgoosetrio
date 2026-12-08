@@ -716,6 +716,17 @@ export const gear = {
           image: '/images/gear/guild-artist-award.jpg',
         },
         {
+          name: 'Thompson T-2',
+          imagesWide: true,
+          detail: 'Built by Ted Thompson · 14-inch body',
+          images: [
+            { src: '/images/gear/thompson-t2-front.jpg', alt: 'Thompson T-2 acoustic guitar, front' },
+            { src: '/images/gear/thompson-t2-back.jpg', alt: 'Thompson T-2 acoustic guitar, flamed maple back' },
+          ],
+          body:
+            'A small-bodied flat-top built by Ted Thompson in British Columbia, with a flamed maple back and a 25½-inch scale. I use it for acoustic blues and ragtime, and for Cuban trova playing: at a fourteen-inch lower bout it is the same size of guitar they use in Cuba, which is most of why it sits right in that music.',
+        },
+        {
           name: 'Tres',
           detail: 'Acoustic and electric',
           body:

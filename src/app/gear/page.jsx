@@ -90,15 +90,15 @@ export default function GearPage({ locale = 'en' }) {
                   {/* Two photographs side by side, for a box that covers more
                       than one thing. Each is shown whole, never cropped. */}
                   {item.images?.length > 0 && (
-                    <div className="gear-pair">
+                    <div className={item.imagesWide ? 'gear-pair gear-pair--wide' : 'gear-pair'}>
                       {item.images.map((ph) => (
                         <img
                           key={ph.src}
                           src={asset(ph.src)}
                           alt={ph.alt}
                           loading="lazy"
-                          width="1200"
-                          height="1500"
+                          width={item.imagesWide ? 1500 : 1200}
+                          height={item.imagesWide ? 1130 : 1500}
                         />
                       ))}
                     </div>

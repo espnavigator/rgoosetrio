@@ -1446,6 +1446,12 @@ a.card:hover {
   border-bottom: 2px solid var(--ink);
 }
 
+/* A landscape pair — guitars photographed lying in their case, rather than
+   the upright shots the default frame is cut for. */
+.gear-pair--wide img {
+  aspect-ratio: 4 / 3;
+}
+
 .gear-pair img {
   width: 100%;
   min-width: 0;

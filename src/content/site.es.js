@@ -532,6 +532,16 @@ export const gear = {
           image: '/images/gear/guild-artist-award.jpg',
         },
         {
+          name: 'Thompson T-2',
+          imagesWide: true,
+          detail: 'Construida por Ted Thompson · caja de 14 pulgadas',
+          images: [
+            { src: '/images/gear/thompson-t2-front.jpg', alt: 'Guitarra acústica Thompson T-2, frente' },
+            { src: '/images/gear/thompson-t2-back.jpg', alt: 'Guitarra acústica Thompson T-2, fondo de arce flameado' },
+          ],
+          body: 'Una guitarra de tapa plana y caja pequeña, construida por Ted Thompson en la Columbia Británica, con fondo de arce flameado y escala de 25½ pulgadas. La uso para blues acústico y ragtime, y para tocar trova cubana: con catorce pulgadas de aro inferior es del mismo tamaño que las guitarras que se usan en Cuba, que es la razón principal por la que encaja en esa música.',
+        },
+        {
           name: 'Tres',
           detail: 'Acústico y eléctrico',
           body: 'Toco el tres tanto acústico como eléctrico. El eléctrico me lo hizo a medida Chapter Guitars, y empezó siendo una guitarra: inspirada en la Siewa Powersonic que tocaba Ali Farka Touré, y construida sobre todo con maderas africanas. Después se convirtió en tres. Así que el instrumento con el que toco el repertorio cubano es, por debajo, una guitarra de África occidental, lo cual es una casualidad o es toda la historia según cómo se mire. El tres está en el centro del son, y es la razón por la que la guitarra se coloca donde se coloca en esta banda.',
